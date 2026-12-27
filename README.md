@@ -14,6 +14,7 @@ I'm a software developer and Applied AI student at George Brown Polytechnic in T
 | [Flight Operations Analytics](https://github.com/fakhirabano/flight-operations-analytics) | Team project. Analyzed arrival delays by airline across 3 million flights, and refined the team's Python code. | Python, pandas, Matplotlib |
 | [Loan Approval Prediction](https://github.com/fakhirabano/loan-approval-prediction) | Team project. Prepared the data with a teammate and implemented the Random Forest model. | Python, scikit-learn |
 | [AdventureWorks Data Engineering](https://github.com/fakhirabano/adventureworks-data-engineering) | Analyzed sales with Hive and Pig, and built an SSIS pipeline that processed 152,782 rows. | Hive, Pig, SSIS, SQL Server |
+| [RouteReady](https://fakhirabano.com/files/routeready-prototype.pdf) | Team project. Built the nine-screen prototype of an AI-assisted dispatch app for electric vans. | Design thinking, prototyping |
 | [Device Fingerprinting](https://github.com/fakhirabano/devicefingerprinting) | MSc thesis code. Built a Python pipeline to clean and analyze a 40 GB dataset. | Python, SQLite |
 
 ## Skills
