@@ -15,8 +15,9 @@ I'm a software developer and Applied AI student at George Brown Polytechnic in T
 | [Loan Approval Prediction](https://github.com/fakhirabano/loan-approval-prediction) | Team project. Prepared the data with a teammate and implemented the Random Forest model. | AI tools, Python, scikit-learn |
 | [AdventureWorks Data Engineering](https://github.com/fakhirabano/adventureworks-data-engineering) | Analyzed sales with Hive and Pig, and built an SSIS pipeline that processed 152,782 rows. | AI tools, Hive, Pig, SSIS, SQL Server |
 | [CoverPilot](https://github.com/fakhirabano/coverpilot-prototype) ([live demo](https://fakhirabano.com/coverpilot/)) | Team project. Built the clickable prototype of an insurance app with customer, broker and insurer views. | AI tools, HTML, CSS, JavaScript |
-| [RouteReady](https://fakhirabano.com/files/routeready-prototype.pdf) | Team project. Built the nine-screen prototype of an AI-assisted dispatch app for electric vans. | AI tools, Design thinking, prototyping |
 | [Device Fingerprinting](https://github.com/fakhirabano/devicefingerprinting) | MSc thesis code. Built a Python pipeline to clean and analyze a 40 GB dataset. | Python, SQLite |
+| [RouteReady (PDF)](https://fakhirabano.com/files/routeready-prototype.pdf) | Team project. Built the nine-screen prototype of an AI-assisted dispatch app to help small delivery companies in GTA to switch to electric vans in a smart and informed manner. | AI tools, Design thinking, prototyping |
+
 
 ## Skills
 
